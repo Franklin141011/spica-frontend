@@ -18,8 +18,6 @@ El backend (PHP + MySQL) se encontraba alojado en un servidor institucional (Den
 - Integración con API externa
 - Generación de ficha en PDF
 
-## Capturas de pantalla
-*(Aquí puedes poner imágenes del sistema funcionando)*
 
 ## Nota
 Este repositorio incluye únicamente el frontend, sin backend ni base de datos.
