@@ -1,0 +1,132 @@
+/* Estilos generales */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f7f7f7; /* Fondo suave */
+}
+
+/* Estilo de las tarjetas en la página Home */
+.MuiCard-root {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px; /* Bordes redondeados */
+}
+
+/* Efecto hover en las tarjetas */
+.MuiCardActionArea-root:hover .MuiCardMedia-root {
+  transform: scale(1.05); /* Efecto de aumento de imagen */
+}
+
+.MuiCardActionArea-root:hover {
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3); /* Sombra en el hover */
+  transition: box-shadow 0.3s ease, transform 0.3s ease; /* Transición suave */
+  background-color: rgba(2, 62, 115, 0.1); /* Ligero cambio de color de fondo */
+}
+
+/* Efecto de entrada animada */
+.fade-in {
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Estilo de los botones */
+.MuiButton-root {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 20px; /* Bordes redondeados */
+}
+
+.MuiButton-root:hover {
+  background-color: #035388; /* Color de fondo al pasar el cursor */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra al pasar el cursor */
+  transform: scale(1.05); /* Leve zoom */
+}
+
+/* Estilos de las filas de la tabla */
+.MuiTableRow-root:hover {
+  background-color: #6bcbf8; /* Fondo de fila al pasar el cursor */
+  transition: background-color 0.3s ease; /* Transición suave */
+}
+
+/* Estilos de la tabla */
+.MuiTableCell-root {
+  text-align: center;
+}
+
+.MuiTableHead-root {
+  background-color: #023E73;
+}
+
+.MuiTableCell-root,
+.MuiTableRow-root {
+  padding: 16px;
+}
+
+.MuiTableCell-root.MuiTableCell-head {
+  font-weight: bold;
+  color: white;
+}
+
+/* Fondo degradado para la página */
+body {
+  background: linear-gradient(to right, #f7f7f7, #e1f5fe); /* Degradado suave */
+}
+
+/* Sombra suave en las tarjetas */
+.MuiCard-root {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  transition: box-shadow 0.3s ease; /* Transición suave para el hover */
+}
+
+/* Estilo de la barra de navegación */
+.MuiAppBar-root {
+  background: rgba(235, 67, 1, 0.8); /* Fondo más oscuro en la navbar */
+  transition: background 0.3s ease;
+}
+
+.MuiAppBar-root:hover {
+  background: rgb(27, 140, 238); /* Cambio de color al pasar el cursor */
+}
+
+/* Ajustes de logo */
+.MuiAppBar-root img {
+  width: 80px; /* Ajustar tamaño del logo */
+  height: auto;
+  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.5)); /* Sombra para resaltar el logo */
+  border-radius: 50%;  /* Borde redondeado para el logo */
+  padding: 5px;  /* Espaciado alrededor del logo */
+  background-color: white;  /* Fondo blanco para mayor contraste */
+}
+
+/* Redondeo de bordes en las imágenes */
+.MuiCardMedia-root {
+  border-radius: 12px;  /* Borde redondeado para las imágenes */
+}
+
+/* Animaciones de entrada */
+.moving-background {
+  animation: moveBackground 30s infinite linear;
+}
+
+@keyframes moveBackground {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+/* Botón de "Regresar" en Login */
+.MuiButton-root {
+  background-color: #023E73; /* Azul oscuro para que combine con el fondo */
+  color: white; /* Texto en blanco para resaltar */
+  &:hover {
+    background-color: #035388; /* Cambio de color en hover */
+  }
+}
